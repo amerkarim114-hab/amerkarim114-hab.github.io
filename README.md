@@ -1,0 +1,7 @@
+# Eng. Amer Karim — project index
+
+فهرس مشاريع Eng. Amer Karim على GitHub Pages.
+
+- الموقع الأساسي: https://eng-amer-karim.vercel.app/
+- كل المشاريع: https://eng-amer-karim.vercel.app/all-projects/
+- فهرس هذه الصفحة: https://amerkarim114-hab.github.io/
