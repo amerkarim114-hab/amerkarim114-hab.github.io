@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://amerkarim114-hab.github.io/sitemap.xml
